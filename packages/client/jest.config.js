@@ -1,4 +1,6 @@
-module.exports = {
+const { withBlacksmith } = require('../../helpers/test/withBlacksmith')
+
+module.exports = withBlacksmith({
   preset: '../../helpers/test/presets/withSnapshotSerializer.js',
   modulePathIgnorePatterns: [
     '<rootDir>/dist/',
@@ -31,4 +33,4 @@ module.exports = {
   testTimeout: 90_000,
   setupFiles: ['./helpers/jestSetup.js'],
   openHandlesTimeout: 10_000,
-}
+})

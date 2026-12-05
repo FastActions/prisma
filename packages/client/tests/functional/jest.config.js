@@ -1,8 +1,10 @@
 'use strict'
 
+const { withBlacksmith } = require('../../../../helpers/test/withBlacksmith')
+
 const isMacOrWindowsCI = Boolean(process.env.CI) && ['darwin', 'win32'].includes(process.platform)
 
-module.exports = () => {
+module.exports = withBlacksmith(() => {
   // Default
   let testTimeout = 30_000
   if (isMacOrWindowsCI) {
@@ -43,4 +45,4 @@ module.exports = () => {
       '^.+\\.(m?j|t)s$': ['./esbuild-transformer', {}],
     },
   }
-}
+})

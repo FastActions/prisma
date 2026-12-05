@@ -45,6 +45,7 @@
     "@typescript-eslint/eslint-plugin": "7.10.0",
     "@typescript-eslint/parser": "7.10.0",
     "@typescript-eslint/utils": "7.10.0",
+    "@useblacksmith/jest": "0.2.2",
     "arg": "5.0.2",
     "batching-toposort": "1.2.0",
     "buffer": "6.0.3",

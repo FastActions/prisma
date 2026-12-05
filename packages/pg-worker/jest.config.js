@@ -1,4 +1,6 @@
-module.exports = {
+const { withBlacksmith } = require('../../helpers/test/withBlacksmith')
+
+module.exports = withBlacksmith({
   transform: {
     '^.+\\.(m?j|t)s$': '@swc/jest',
   },
@@ -21,4 +23,4 @@ module.exports = {
       },
     ],
   ],
-}
+})
